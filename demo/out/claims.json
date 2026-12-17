@@ -1,0 +1,296 @@
+[
+ {
+  "ts": "00:00",
+  "type": "list_item",
+  "value": "RETRY_LIMIT=7",
+  "context": "Deploy settings list, left column"
+ },
+ {
+  "ts": "00:00",
+  "type": "identifier",
+  "value": "RETRY_LIMIT",
+  "context": "Deploy settings, setting key"
+ },
+ {
+  "ts": "00:00",
+  "type": "number",
+  "value": "7",
+  "context": "Deploy settings, RETRY_LIMIT value"
+ },
+ {
+  "ts": "00:00",
+  "type": "list_item",
+  "value": "pool_size = 48",
+  "context": "Deploy settings list, right column"
+ },
+ {
+  "ts": "00:00",
+  "type": "identifier",
+  "value": "pool_size",
+  "context": "Deploy settings, setting key"
+ },
+ {
+  "ts": "00:00",
+  "type": "number",
+  "value": "48",
+  "context": "Deploy settings, pool_size value"
+ },
+ {
+  "ts": "00:00",
+  "type": "list_item",
+  "value": "image: acme/worker:2.10.13-rc1",
+  "context": "Deploy settings list, left column"
+ },
+ {
+  "ts": "00:00",
+  "type": "identifier",
+  "value": "acme/worker:2.10.13-rc1",
+  "context": "Deploy settings, container image identifier"
+ },
+ {
+  "ts": "00:00",
+  "type": "name",
+  "value": "acme",
+  "context": "Deploy settings, image namespace"
+ },
+ {
+  "ts": "00:00",
+  "type": "identifier",
+  "value": "2.10.13-rc1",
+  "context": "Deploy settings, image version tag"
+ },
+ {
+  "ts": "00:00",
+  "type": "list_item",
+  "value": "commit 8f0b11a7",
+  "context": "Deploy settings list, right column"
+ },
+ {
+  "ts": "00:00",
+  "type": "identifier",
+  "value": "8f0b11a7",
+  "context": "Deploy settings, commit identifier"
+ },
+ {
+  "ts": "00:00",
+  "type": "list_item",
+  "value": "timeout_ms = 15500",
+  "context": "Deploy settings list, left column"
+ },
+ {
+  "ts": "00:00",
+  "type": "identifier",
+  "value": "timeout_ms",
+  "context": "Deploy settings, setting key"
+ },
+ {
+  "ts": "00:00",
+  "type": "number",
+  "value": "15500",
+  "context": "Deploy settings, timeout_ms value"
+ },
+ {
+  "ts": "00:00",
+  "type": "list_item",
+  "value": "region: ap-southeast-1",
+  "context": "Deploy settings list, right column"
+ },
+ {
+  "ts": "00:00",
+  "type": "identifier",
+  "value": "ap-southeast-1",
+  "context": "Deploy settings, region identifier"
+ },
+ {
+  "ts": "00:00",
+  "type": "list_item",
+  "value": "cache_ttl = 3600s",
+  "context": "Deploy settings list, left column"
+ },
+ {
+  "ts": "00:00",
+  "type": "identifier",
+  "value": "cache_ttl",
+  "context": "Deploy settings, setting key"
+ },
+ {
+  "ts": "00:00",
+  "type": "number",
+  "value": "3600s",
+  "context": "Deploy settings, cache_ttl duration"
+ },
+ {
+  "ts": "00:08",
+  "type": "number",
+  "value": "14:02",
+  "context": "Error log title start time"
+ },
+ {
+  "ts": "00:08",
+  "type": "number",
+  "value": "14:08",
+  "context": "Error log title end time"
+ },
+ {
+  "ts": "00:08",
+  "type": "list_item",
+  "value": "14:02:11 E1107 queue full (n=1024)",
+  "context": "Error log, 14:02 to 14:08"
+ },
+ {
+  "ts": "00:08",
+  "type": "identifier",
+  "value": "E1107",
+  "context": "Error log, first entry code"
+ },
+ {
+  "ts": "00:08",
+  "type": "count",
+  "value": "1024",
+  "context": "Error log, queue full n value"
+ },
+ {
+  "ts": "00:08",
+  "type": "list_item",
+  "value": "14:03:48 E1170 lease lost id=0x7f88a1",
+  "context": "Error log, 14:02 to 14:08"
+ },
+ {
+  "ts": "00:08",
+  "type": "identifier",
+  "value": "E1170",
+  "context": "Error log, second entry code"
+ },
+ {
+  "ts": "00:08",
+  "type": "identifier",
+  "value": "0x7f88a1",
+  "context": "Error log, lease lost id"
+ },
+ {
+  "ts": "00:08",
+  "type": "list_item",
+  "value": "14:06:02 W0032 retry 3/7 in 1550ms",
+  "context": "Error log, 14:02 to 14:08"
+ },
+ {
+  "ts": "00:08",
+  "type": "identifier",
+  "value": "W0032",
+  "context": "Error log, third entry code"
+ },
+ {
+  "ts": "00:08",
+  "type": "count",
+  "value": "3/7",
+  "context": "Error log, retry attempt ratio"
+ },
+ {
+  "ts": "00:08",
+  "type": "number",
+  "value": "1550ms",
+  "context": "Error log, retry delay duration"
+ },
+ {
+  "ts": "00:08",
+  "type": "list_item",
+  "value": "14:08:59 I0001 recovered, 98.01% ok",
+  "context": "Error log, 14:02 to 14:08"
+ },
+ {
+  "ts": "00:08",
+  "type": "identifier",
+  "value": "I0001",
+  "context": "Error log, fourth entry code"
+ },
+ {
+  "ts": "00:08",
+  "type": "number",
+  "value": "98.01%",
+  "context": "Error log, recovered ok percentage"
+ },
+ {
+  "ts": "00:16",
+  "type": "list_item",
+  "value": "parser-repair $41.07",
+  "context": "Monthly cost by job"
+ },
+ {
+  "ts": "00:16",
+  "type": "identifier",
+  "value": "parser-repair",
+  "context": "Monthly cost by job, job name"
+ },
+ {
+  "ts": "00:16",
+  "type": "number",
+  "value": "$41.07",
+  "context": "Monthly cost by job, parser-repair cost"
+ },
+ {
+  "ts": "00:16",
+  "type": "list_item",
+  "value": "nightly-audit $14.70",
+  "context": "Monthly cost by job"
+ },
+ {
+  "ts": "00:16",
+  "type": "identifier",
+  "value": "nightly-audit",
+  "context": "Monthly cost by job, job name"
+ },
+ {
+  "ts": "00:16",
+  "type": "number",
+  "value": "$14.70",
+  "context": "Monthly cost by job, nightly-audit cost"
+ },
+ {
+  "ts": "00:16",
+  "type": "list_item",
+  "value": "link-checker $4.17",
+  "context": "Monthly cost by job"
+ },
+ {
+  "ts": "00:16",
+  "type": "identifier",
+  "value": "link-checker",
+  "context": "Monthly cost by job, job name"
+ },
+ {
+  "ts": "00:16",
+  "type": "number",
+  "value": "$4.17",
+  "context": "Monthly cost by job, link-checker cost"
+ },
+ {
+  "ts": "00:16",
+  "type": "list_item",
+  "value": "image-resize $47.10",
+  "context": "Monthly cost by job"
+ },
+ {
+  "ts": "00:16",
+  "type": "identifier",
+  "value": "image-resize",
+  "context": "Monthly cost by job, job name"
+ },
+ {
+  "ts": "00:16",
+  "type": "number",
+  "value": "$47.10",
+  "context": "Monthly cost by job, image-resize cost"
+ },
+ {
+  "ts": "00:16",
+  "type": "list_item",
+  "value": "total $107.04",
+  "context": "Monthly cost by job"
+ },
+ {
+  "ts": "00:16",
+  "type": "number",
+  "value": "$107.04",
+  "context": "Monthly cost by job, total cost"
+ }
+]

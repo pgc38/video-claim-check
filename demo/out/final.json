@@ -1,0 +1,446 @@
+{
+ "claims": [
+  {
+   "i": 0,
+   "ts": "00:00",
+   "type": "list_item",
+   "claimed": "RETRY_LIMIT=7",
+   "verdict": "corrected",
+   "observed": "RETRY_LlMIT=7",
+   "note": null
+  },
+  {
+   "i": 1,
+   "ts": "00:00",
+   "type": "identifier",
+   "claimed": "RETRY_LIMIT",
+   "verdict": "corrected",
+   "observed": "RETRY_LlMIT",
+   "note": null
+  },
+  {
+   "i": 2,
+   "ts": "00:00",
+   "type": "number",
+   "claimed": "7",
+   "verdict": "confirmed",
+   "observed": "7",
+   "note": null
+  },
+  {
+   "i": 3,
+   "ts": "00:00",
+   "type": "list_item",
+   "claimed": "pool_size = 48",
+   "verdict": "confirmed",
+   "observed": "pool_size = 48",
+   "note": null
+  },
+  {
+   "i": 4,
+   "ts": "00:00",
+   "type": "identifier",
+   "claimed": "pool_size",
+   "verdict": "confirmed",
+   "observed": "pool_size",
+   "note": null
+  },
+  {
+   "i": 5,
+   "ts": "00:00",
+   "type": "number",
+   "claimed": "48",
+   "verdict": "confirmed",
+   "observed": "48",
+   "note": null
+  },
+  {
+   "i": 6,
+   "ts": "00:00",
+   "type": "list_item",
+   "claimed": "image: acme/worker:2.10.13-rc1",
+   "verdict": "confirmed",
+   "observed": "image: acme/worker:2.10.13-rc1",
+   "note": null
+  },
+  {
+   "i": 7,
+   "ts": "00:00",
+   "type": "identifier",
+   "claimed": "acme/worker:2.10.13-rc1",
+   "verdict": "confirmed",
+   "observed": "acme/worker:2.10.13-rc1",
+   "note": null
+  },
+  {
+   "i": 8,
+   "ts": "00:00",
+   "type": "name",
+   "claimed": "acme",
+   "verdict": "confirmed",
+   "observed": "acme",
+   "note": null
+  },
+  {
+   "i": 9,
+   "ts": "00:00",
+   "type": "identifier",
+   "claimed": "2.10.13-rc1",
+   "verdict": "confirmed",
+   "observed": "2.10.13-rc1",
+   "note": null
+  },
+  {
+   "i": 10,
+   "ts": "00:00",
+   "type": "list_item",
+   "claimed": "commit 8f0b11a7",
+   "verdict": "corrected",
+   "observed": "commit 8f001lb7",
+   "note": null
+  },
+  {
+   "i": 11,
+   "ts": "00:00",
+   "type": "identifier",
+   "claimed": "8f0b11a7",
+   "verdict": "corrected",
+   "observed": "8f001lb7",
+   "note": null
+  },
+  {
+   "i": 12,
+   "ts": "00:00",
+   "type": "list_item",
+   "claimed": "timeout_ms = 15500",
+   "verdict": "confirmed",
+   "observed": "timeout_ms = 15500",
+   "note": null
+  },
+  {
+   "i": 13,
+   "ts": "00:00",
+   "type": "identifier",
+   "claimed": "timeout_ms",
+   "verdict": "confirmed",
+   "observed": "timeout_ms",
+   "note": null
+  },
+  {
+   "i": 14,
+   "ts": "00:00",
+   "type": "number",
+   "claimed": "15500",
+   "verdict": "confirmed",
+   "observed": "15500",
+   "note": null
+  },
+  {
+   "i": 15,
+   "ts": "00:00",
+   "type": "list_item",
+   "claimed": "region: ap-southeast-1",
+   "verdict": "corrected",
+   "observed": "region: ap-southeast-l",
+   "note": null
+  },
+  {
+   "i": 16,
+   "ts": "00:00",
+   "type": "identifier",
+   "claimed": "ap-southeast-1",
+   "verdict": "corrected",
+   "observed": "ap-southeast-l",
+   "note": null
+  },
+  {
+   "i": 17,
+   "ts": "00:00",
+   "type": "list_item",
+   "claimed": "cache_ttl = 3600s",
+   "verdict": "confirmed",
+   "observed": "cache_ttl = 3600s",
+   "note": null
+  },
+  {
+   "i": 18,
+   "ts": "00:00",
+   "type": "identifier",
+   "claimed": "cache_ttl",
+   "verdict": "confirmed",
+   "observed": "cache_ttl",
+   "note": null
+  },
+  {
+   "i": 19,
+   "ts": "00:00",
+   "type": "number",
+   "claimed": "3600s",
+   "verdict": "confirmed",
+   "observed": "3600s",
+   "note": null
+  },
+  {
+   "i": 20,
+   "ts": "00:08",
+   "type": "number",
+   "claimed": "14:02",
+   "verdict": "confirmed",
+   "observed": "14:02",
+   "note": null
+  },
+  {
+   "i": 21,
+   "ts": "00:08",
+   "type": "number",
+   "claimed": "14:08",
+   "verdict": "corrected",
+   "observed": "14:09",
+   "note": null
+  },
+  {
+   "i": 22,
+   "ts": "00:08",
+   "type": "list_item",
+   "claimed": "14:02:11 E1107 queue full (n=1024)",
+   "verdict": "confirmed",
+   "observed": "14:02:11 E1107 queue full (n=1024)",
+   "note": null
+  },
+  {
+   "i": 23,
+   "ts": "00:08",
+   "type": "identifier",
+   "claimed": "E1107",
+   "verdict": "confirmed",
+   "observed": "E1107",
+   "note": null
+  },
+  {
+   "i": 24,
+   "ts": "00:08",
+   "type": "count",
+   "claimed": "1024",
+   "verdict": "confirmed",
+   "observed": "1024",
+   "note": null
+  },
+  {
+   "i": 25,
+   "ts": "00:08",
+   "type": "list_item",
+   "claimed": "14:03:48 E1170 lease lost id=0x7f88a1",
+   "verdict": "corrected",
+   "observed": "14:03:48 E1170 lease lost id=0x7fB8e1",
+   "note": null
+  },
+  {
+   "i": 26,
+   "ts": "00:08",
+   "type": "identifier",
+   "claimed": "E1170",
+   "verdict": "confirmed",
+   "observed": "E1170",
+   "note": null
+  },
+  {
+   "i": 27,
+   "ts": "00:08",
+   "type": "identifier",
+   "claimed": "0x7f88a1",
+   "verdict": "corrected",
+   "observed": "0x7fB8e1",
+   "note": null
+  },
+  {
+   "i": 28,
+   "ts": "00:08",
+   "type": "list_item",
+   "claimed": "14:06:02 W0032 retry 3/7 in 1550ms",
+   "verdict": "confirmed",
+   "observed": "14:06:02 W0032 retry 3/7 in 1550ms",
+   "note": null
+  },
+  {
+   "i": 29,
+   "ts": "00:08",
+   "type": "identifier",
+   "claimed": "W0032",
+   "verdict": "confirmed",
+   "observed": "W0032",
+   "note": null
+  },
+  {
+   "i": 30,
+   "ts": "00:08",
+   "type": "count",
+   "claimed": "3/7",
+   "verdict": "confirmed",
+   "observed": "3/7",
+   "note": null
+  },
+  {
+   "i": 31,
+   "ts": "00:08",
+   "type": "number",
+   "claimed": "1550ms",
+   "verdict": "confirmed",
+   "observed": "1550ms",
+   "note": null
+  },
+  {
+   "i": 32,
+   "ts": "00:08",
+   "type": "list_item",
+   "claimed": "14:08:59 I0001 recovered, 98.01% ok",
+   "verdict": "corrected",
+   "observed": "14:08:59 I0001 recovered, 98.61% ok",
+   "note": null
+  },
+  {
+   "i": 33,
+   "ts": "00:08",
+   "type": "identifier",
+   "claimed": "I0001",
+   "verdict": "confirmed",
+   "observed": "I0001",
+   "note": null
+  },
+  {
+   "i": 34,
+   "ts": "00:08",
+   "type": "number",
+   "claimed": "98.01%",
+   "verdict": "corrected",
+   "observed": "98.61%",
+   "note": null
+  },
+  {
+   "i": 35,
+   "ts": "00:16",
+   "type": "list_item",
+   "claimed": "parser-repair $41.07",
+   "verdict": "confirmed",
+   "observed": "parser-repair $41.07",
+   "note": null
+  },
+  {
+   "i": 36,
+   "ts": "00:16",
+   "type": "identifier",
+   "claimed": "parser-repair",
+   "verdict": "confirmed",
+   "observed": "parser-repair",
+   "note": null
+  },
+  {
+   "i": 37,
+   "ts": "00:16",
+   "type": "number",
+   "claimed": "$41.07",
+   "verdict": "confirmed",
+   "observed": "$41.07",
+   "note": null
+  },
+  {
+   "i": 38,
+   "ts": "00:16",
+   "type": "list_item",
+   "claimed": "nightly-audit $14.70",
+   "verdict": "confirmed",
+   "observed": "nightly-audit $14.70",
+   "note": null
+  },
+  {
+   "i": 39,
+   "ts": "00:16",
+   "type": "identifier",
+   "claimed": "nightly-audit",
+   "verdict": "confirmed",
+   "observed": "nightly-audit",
+   "note": null
+  },
+  {
+   "i": 40,
+   "ts": "00:16",
+   "type": "number",
+   "claimed": "$14.70",
+   "verdict": "confirmed",
+   "observed": "$14.70",
+   "note": null
+  },
+  {
+   "i": 41,
+   "ts": "00:16",
+   "type": "list_item",
+   "claimed": "link-checker $4.17",
+   "verdict": "confirmed",
+   "observed": "link-checker $4.17",
+   "note": null
+  },
+  {
+   "i": 42,
+   "ts": "00:16",
+   "type": "identifier",
+   "claimed": "link-checker",
+   "verdict": "confirmed",
+   "observed": "link-checker",
+   "note": null
+  },
+  {
+   "i": 43,
+   "ts": "00:16",
+   "type": "number",
+   "claimed": "$4.17",
+   "verdict": "confirmed",
+   "observed": "$4.17",
+   "note": null
+  },
+  {
+   "i": 44,
+   "ts": "00:16",
+   "type": "list_item",
+   "claimed": "image-resize $47.10",
+   "verdict": "confirmed",
+   "observed": "image-resize $47.10",
+   "note": null
+  },
+  {
+   "i": 45,
+   "ts": "00:16",
+   "type": "identifier",
+   "claimed": "image-resize",
+   "verdict": "confirmed",
+   "observed": "image-resize",
+   "note": null
+  },
+  {
+   "i": 46,
+   "ts": "00:16",
+   "type": "number",
+   "claimed": "$47.10",
+   "verdict": "confirmed",
+   "observed": "$47.10",
+   "note": null
+  },
+  {
+   "i": 47,
+   "ts": "00:16",
+   "type": "list_item",
+   "claimed": "total $107.04",
+   "verdict": "confirmed",
+   "observed": "total $107.04",
+   "note": null
+  },
+  {
+   "i": 48,
+   "ts": "00:16",
+   "type": "number",
+   "claimed": "$107.04",
+   "verdict": "confirmed",
+   "observed": "$107.04",
+   "note": null
+  }
+ ],
+ "missing_items": []
+}

@@ -1,0 +1,378 @@
+[
+ {
+  "cluster": 0,
+  "t0": 0,
+  "ts": "00:00",
+  "claims": [
+   {
+    "ts": "00:00",
+    "type": "list_item",
+    "value": "RETRY_LIMIT=7",
+    "context": "Deploy settings list, left column",
+    "_i": 0
+   },
+   {
+    "ts": "00:00",
+    "type": "identifier",
+    "value": "RETRY_LIMIT",
+    "context": "Deploy settings, setting key",
+    "_i": 1
+   },
+   {
+    "ts": "00:00",
+    "type": "number",
+    "value": "7",
+    "context": "Deploy settings, RETRY_LIMIT value",
+    "_i": 2
+   },
+   {
+    "ts": "00:00",
+    "type": "list_item",
+    "value": "pool_size = 48",
+    "context": "Deploy settings list, right column",
+    "_i": 3
+   },
+   {
+    "ts": "00:00",
+    "type": "identifier",
+    "value": "pool_size",
+    "context": "Deploy settings, setting key",
+    "_i": 4
+   },
+   {
+    "ts": "00:00",
+    "type": "number",
+    "value": "48",
+    "context": "Deploy settings, pool_size value",
+    "_i": 5
+   },
+   {
+    "ts": "00:00",
+    "type": "list_item",
+    "value": "image: acme/worker:2.10.13-rc1",
+    "context": "Deploy settings list, left column",
+    "_i": 6
+   },
+   {
+    "ts": "00:00",
+    "type": "identifier",
+    "value": "acme/worker:2.10.13-rc1",
+    "context": "Deploy settings, container image identifier",
+    "_i": 7
+   },
+   {
+    "ts": "00:00",
+    "type": "name",
+    "value": "acme",
+    "context": "Deploy settings, image namespace",
+    "_i": 8
+   },
+   {
+    "ts": "00:00",
+    "type": "identifier",
+    "value": "2.10.13-rc1",
+    "context": "Deploy settings, image version tag",
+    "_i": 9
+   },
+   {
+    "ts": "00:00",
+    "type": "list_item",
+    "value": "commit 8f0b11a7",
+    "context": "Deploy settings list, right column",
+    "_i": 10
+   },
+   {
+    "ts": "00:00",
+    "type": "identifier",
+    "value": "8f0b11a7",
+    "context": "Deploy settings, commit identifier",
+    "_i": 11
+   },
+   {
+    "ts": "00:00",
+    "type": "list_item",
+    "value": "timeout_ms = 15500",
+    "context": "Deploy settings list, left column",
+    "_i": 12
+   },
+   {
+    "ts": "00:00",
+    "type": "identifier",
+    "value": "timeout_ms",
+    "context": "Deploy settings, setting key",
+    "_i": 13
+   },
+   {
+    "ts": "00:00",
+    "type": "number",
+    "value": "15500",
+    "context": "Deploy settings, timeout_ms value",
+    "_i": 14
+   },
+   {
+    "ts": "00:00",
+    "type": "list_item",
+    "value": "region: ap-southeast-1",
+    "context": "Deploy settings list, right column",
+    "_i": 15
+   },
+   {
+    "ts": "00:00",
+    "type": "identifier",
+    "value": "ap-southeast-1",
+    "context": "Deploy settings, region identifier",
+    "_i": 16
+   },
+   {
+    "ts": "00:00",
+    "type": "list_item",
+    "value": "cache_ttl = 3600s",
+    "context": "Deploy settings list, left column",
+    "_i": 17
+   },
+   {
+    "ts": "00:00",
+    "type": "identifier",
+    "value": "cache_ttl",
+    "context": "Deploy settings, setting key",
+    "_i": 18
+   },
+   {
+    "ts": "00:00",
+    "type": "number",
+    "value": "3600s",
+    "context": "Deploy settings, cache_ttl duration",
+    "_i": 19
+   }
+  ],
+  "frames": [
+   "c000_0.4.jpg",
+   "c000_1.5.jpg"
+  ]
+ },
+ {
+  "cluster": 1,
+  "t0": 8,
+  "ts": "00:08",
+  "claims": [
+   {
+    "ts": "00:08",
+    "type": "number",
+    "value": "14:02",
+    "context": "Error log title start time",
+    "_i": 20
+   },
+   {
+    "ts": "00:08",
+    "type": "number",
+    "value": "14:08",
+    "context": "Error log title end time",
+    "_i": 21
+   },
+   {
+    "ts": "00:08",
+    "type": "list_item",
+    "value": "14:02:11 E1107 queue full (n=1024)",
+    "context": "Error log, 14:02 to 14:08",
+    "_i": 22
+   },
+   {
+    "ts": "00:08",
+    "type": "identifier",
+    "value": "E1107",
+    "context": "Error log, first entry code",
+    "_i": 23
+   },
+   {
+    "ts": "00:08",
+    "type": "count",
+    "value": "1024",
+    "context": "Error log, queue full n value",
+    "_i": 24
+   },
+   {
+    "ts": "00:08",
+    "type": "list_item",
+    "value": "14:03:48 E1170 lease lost id=0x7f88a1",
+    "context": "Error log, 14:02 to 14:08",
+    "_i": 25
+   },
+   {
+    "ts": "00:08",
+    "type": "identifier",
+    "value": "E1170",
+    "context": "Error log, second entry code",
+    "_i": 26
+   },
+   {
+    "ts": "00:08",
+    "type": "identifier",
+    "value": "0x7f88a1",
+    "context": "Error log, lease lost id",
+    "_i": 27
+   },
+   {
+    "ts": "00:08",
+    "type": "list_item",
+    "value": "14:06:02 W0032 retry 3/7 in 1550ms",
+    "context": "Error log, 14:02 to 14:08",
+    "_i": 28
+   },
+   {
+    "ts": "00:08",
+    "type": "identifier",
+    "value": "W0032",
+    "context": "Error log, third entry code",
+    "_i": 29
+   },
+   {
+    "ts": "00:08",
+    "type": "count",
+    "value": "3/7",
+    "context": "Error log, retry attempt ratio",
+    "_i": 30
+   },
+   {
+    "ts": "00:08",
+    "type": "number",
+    "value": "1550ms",
+    "context": "Error log, retry delay duration",
+    "_i": 31
+   },
+   {
+    "ts": "00:08",
+    "type": "list_item",
+    "value": "14:08:59 I0001 recovered, 98.01% ok",
+    "context": "Error log, 14:02 to 14:08",
+    "_i": 32
+   },
+   {
+    "ts": "00:08",
+    "type": "identifier",
+    "value": "I0001",
+    "context": "Error log, fourth entry code",
+    "_i": 33
+   },
+   {
+    "ts": "00:08",
+    "type": "number",
+    "value": "98.01%",
+    "context": "Error log, recovered ok percentage",
+    "_i": 34
+   }
+  ],
+  "frames": [
+   "c001_0.4.jpg",
+   "c001_1.5.jpg"
+  ]
+ },
+ {
+  "cluster": 2,
+  "t0": 16,
+  "ts": "00:16",
+  "claims": [
+   {
+    "ts": "00:16",
+    "type": "list_item",
+    "value": "parser-repair $41.07",
+    "context": "Monthly cost by job",
+    "_i": 35
+   },
+   {
+    "ts": "00:16",
+    "type": "identifier",
+    "value": "parser-repair",
+    "context": "Monthly cost by job, job name",
+    "_i": 36
+   },
+   {
+    "ts": "00:16",
+    "type": "number",
+    "value": "$41.07",
+    "context": "Monthly cost by job, parser-repair cost",
+    "_i": 37
+   },
+   {
+    "ts": "00:16",
+    "type": "list_item",
+    "value": "nightly-audit $14.70",
+    "context": "Monthly cost by job",
+    "_i": 38
+   },
+   {
+    "ts": "00:16",
+    "type": "identifier",
+    "value": "nightly-audit",
+    "context": "Monthly cost by job, job name",
+    "_i": 39
+   },
+   {
+    "ts": "00:16",
+    "type": "number",
+    "value": "$14.70",
+    "context": "Monthly cost by job, nightly-audit cost",
+    "_i": 40
+   },
+   {
+    "ts": "00:16",
+    "type": "list_item",
+    "value": "link-checker $4.17",
+    "context": "Monthly cost by job",
+    "_i": 41
+   },
+   {
+    "ts": "00:16",
+    "type": "identifier",
+    "value": "link-checker",
+    "context": "Monthly cost by job, job name",
+    "_i": 42
+   },
+   {
+    "ts": "00:16",
+    "type": "number",
+    "value": "$4.17",
+    "context": "Monthly cost by job, link-checker cost",
+    "_i": 43
+   },
+   {
+    "ts": "00:16",
+    "type": "list_item",
+    "value": "image-resize $47.10",
+    "context": "Monthly cost by job",
+    "_i": 44
+   },
+   {
+    "ts": "00:16",
+    "type": "identifier",
+    "value": "image-resize",
+    "context": "Monthly cost by job, job name",
+    "_i": 45
+   },
+   {
+    "ts": "00:16",
+    "type": "number",
+    "value": "$47.10",
+    "context": "Monthly cost by job, image-resize cost",
+    "_i": 46
+   },
+   {
+    "ts": "00:16",
+    "type": "list_item",
+    "value": "total $107.04",
+    "context": "Monthly cost by job",
+    "_i": 47
+   },
+   {
+    "ts": "00:16",
+    "type": "number",
+    "value": "$107.04",
+    "context": "Monthly cost by job, total cost",
+    "_i": 48
+   }
+  ],
+  "frames": [
+   "c002_0.4.jpg",
+   "c002_1.5.jpg"
+  ]
+ }
+]
